@@ -1,0 +1,21 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api/nba
+
+spring:
+  application:
+    name: nba-game-feed-analyze
+  main:
+    keep-alive: true
+  ai:
+    deepseek:
+      api-key: ${DEEPSEEK_API_KEY}
+      base-url: https://api.deepseek.com
+      chat:
+        model: deepseek-v4-pro
+
+nba:
+  feed:
+    poll-interval-ms: 5000
+    advice-interval-ms: 300000

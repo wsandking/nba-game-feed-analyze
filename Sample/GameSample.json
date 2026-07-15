@@ -1,0 +1,117 @@
+{
+    "gameId": "0042500164",
+    "gameCode": "20260425/DENMIN",
+    "gameStatus": 2,
+    "gameStatusText": "Q1 10:41",
+    "period": 1,
+    "gameClock": "PT10M41.00S",
+    "gameTimeUTC": "2026-04-26T00:30:00Z",
+    "gameEt": "2026-04-25T20:30:00-04:00",
+    "regulationPeriods": 4,
+    "ifNecessary": false,
+    "seriesGameNumber": "Game 4",
+    "gameLabel": "West First Round",
+    "gameSubLabel": "Game 4",
+    "seriesText": "MIN leads 2-1",
+    "seriesConference": "West",
+    "poRoundDesc": "1st Round",
+    "gameSubtype": "",
+    "isNeutral": false,
+    "homeTeam": {
+      "teamId": 1610612750,
+      "teamName": "Timberwolves",
+      "teamCity": "Minnesota",
+      "teamTricode": "MIN",
+      "wins": 2,
+      "losses": 1,
+      "score": 5,
+      "seed": 6,
+      "inBonus": "0",
+      "timeoutsRemaining": 6,
+      "periods": [
+        {
+          "period": 1,
+          "periodType": "REGULAR",
+          "score": 5
+        },
+        {
+          "period": 2,
+          "periodType": "REGULAR",
+          "score": 0
+        },
+        {
+          "period": 3,
+          "periodType": "REGULAR",
+          "score": 0
+        },
+        {
+          "period": 4,
+          "periodType": "REGULAR",
+          "score": 0
+        }
+      ]
+    },
+    "awayTeam": {
+      "teamId": 1610612743,
+      "teamName": "Nuggets",
+      "teamCity": "Denver",
+      "teamTricode": "DEN",
+      "wins": 1,
+      "losses": 2,
+      "score": 0,
+      "seed": 3,
+      "inBonus": "0",
+      "timeoutsRemaining": 7,
+      "periods": [
+        {
+          "period": 1,
+          "periodType": "REGULAR",
+          "score": 0
+        },
+        {
+          "period": 2,
+          "periodType": "REGULAR",
+          "score": 0
+        },
+        {
+          "period": 3,
+          "periodType": "REGULAR",
+          "score": 0
+        },
+        {
+          "period": 4,
+          "periodType": "REGULAR",
+          "score": 0
+        }
+      ]
+    },
+    "gameLeaders": {
+      "homeLeaders": {
+        "personId": 1630162,
+        "name": "Anthony Edwards",
+        "jerseyNum": "5",
+        "position": "G",
+        "teamTricode": "MIN",
+        "playerSlug": "anthony-edwards",
+        "points": 3,
+        "rebounds": 1,
+        "assists": 0
+      },
+      "awayLeaders": {
+        "personId": 0,
+        "name": null,
+        "jerseyNum": null,
+        "position": null,
+        "teamTricode": null,
+        "playerSlug": null,
+        "points": 0,
+        "rebounds": 0,
+        "assists": 0
+      }
+    },
+    "pbOdds": {
+      "team": null,
+      "odds": 0.0,
+      "suspended": 0
+    }
+  }
